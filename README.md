@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 🎨 Frontend Developer with strong UX/UI Design foundations  
-📍 Dominican Republic!--
+📍 Dominican Republic!
 
 I’m a Frontend Developer with a background in UX/UI Design and Software Development, focused on creating **functional, accessible, and visually consistent digital experiences**.  
 My hybrid profile allows me to bridge design and development, collaborating effectively with product and engineering teams to build user-centered solutions.
